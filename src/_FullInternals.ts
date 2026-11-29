@@ -25,6 +25,7 @@ import { Wedge } from './shapes/Wedge.ts';
 import { Blur } from './filters/Blur.ts';
 import { Brighten } from './filters/Brighten.ts';
 import { Brightness } from './filters/Brightness.ts';
+import { ClearColors } from './filters/ClearColors.ts';
 import { Contrast } from './filters/Contrast.ts';
 import { Emboss } from './filters/Emboss.ts';
 import { Enhance } from './filters/Enhance.ts';
@@ -70,6 +71,7 @@ export const Konva = Core.Util._assign(Core, {
     Blur,
     Brightness,
     Brighten,
+    ClearColors,
     Contrast,
     Emboss,
     Enhance,
